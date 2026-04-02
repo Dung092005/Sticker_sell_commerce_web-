@@ -1,0 +1,19 @@
+# Uploads (user-uploaded images)
+uploads/categories/*
+uploads/products/*
+!uploads/categories/.gitkeep
+!uploads/products/.gitkeep
+
+# Database files
+database/*.db
+
+# Test files
+test_db.php
+test_mysql.php
+
+# IDE / OS files
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
